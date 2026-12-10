@@ -412,6 +412,16 @@
 
     var yr = $('#yr');
     if (yr) txt(yr, String(new Date().getFullYear()));
+
+    /* the sticky bar repeats the booking CTA, so it steps aside while the form is on screen */
+    if ('IntersectionObserver' in window) {
+      var bar = $('#botbar'), booking = $('#booking');
+      if (bar && booking) {
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) { bar.classList.toggle('is-hidden', en.isIntersecting); });
+        }, { threshold: 0.18 }).observe(booking);
+      }
+    }
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
