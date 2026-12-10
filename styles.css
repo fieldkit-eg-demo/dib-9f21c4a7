@@ -334,6 +334,7 @@ form .btn-block { margin-top: 6px; }
 .botbar {
   position: fixed; inset-inline: 0; bottom: 0; z-index: 60;
   display: flex; gap: 10px; align-items: center;
+  transition: transform .26s var(--ease);
   padding: 10px var(--pad) calc(10px + env(safe-area-inset-bottom));
   background: rgba(255, 255, 255, .96);
   backdrop-filter: blur(12px);
@@ -342,6 +343,7 @@ form .btn-block { margin-top: 6px; }
 .botbar .btn { flex: 1; height: 50px; }
 .botbar .btn-call { flex: 0 0 50px; width: 50px; padding: 0; color: var(--blue); }
 .botbar .btn-call .i { width: 21px; height: 21px; }
+.botbar.is-hidden { transform: translateY(112%); }
 
 /* ---------- sheet ---------- */
 .sheet-bg {
