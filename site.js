@@ -25,12 +25,12 @@ var SITE = {
     addressNoteEn: 'Above Miami Market, next to Othman Market',
     mapQuery: 'ش مدرسة القدس ميامي الجديدة الاسكندرية',
 
-    /* The clinic page lists "Always open". Facebook shows that by default when
-       no hours are set, so it is shown with its source, not as a promise. */
-    hoursAr: 'مفتوح دائمًا',
-    hoursEn: 'Always open',
-    hoursNoteAr: 'كما هو مذكور على صفحة العيادة على فيسبوك',
-    hoursNoteEn: 'As listed on the clinic Facebook page',
+    /* The clinic has not published working hours, so the page makes no hours
+       claim: it says the time is confirmed with the clinic on WhatsApp. */
+    hoursAr: 'بتتأكد مع العيادة على واتساب وقت الحجز',
+    hoursEn: 'Confirmed with the clinic on WhatsApp when you book',
+    hoursNoteAr: 'اختار اليوم والوقت اللي يناسبك، والعيادة هتأكدلك الميعاد.',
+    hoursNoteEn: 'Pick the day and time that suit you, and the clinic confirms the appointment.',
 
     facebook: 'https://www.facebook.com/profile.php?id=100082579188647'
   },
