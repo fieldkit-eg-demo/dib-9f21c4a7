@@ -380,7 +380,9 @@ html[lang="en"] .msg { font-family: var(--font-en); }
 }
 .sheet-foot { display: flex; gap: 10px; padding-top: 12px; margin-top: 12px; border-top: 1px solid var(--line); }
 .sheet-foot .btn { flex: 1; }
-.sheet-foot .btn-ghost { flex: 0 0 auto; padding: 0 16px; font-size: .86rem; }
+.sheet-foot .btn-ghost { flex: 0 0 auto; padding: 0 14px; font-size: .86rem; }
+.sheet-foot .btn-wa { font-size: .88rem; padding: 0 14px; white-space: nowrap; }
+html[lang="en"] .sheet-foot .btn-wa { font-size: .84rem; }
 
 /* ---------- toast ---------- */
 .toast {
